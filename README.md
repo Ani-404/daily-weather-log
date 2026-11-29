@@ -1,7 +1,6 @@
 # Daily Weather Log
 
 A tiny, professional project that fetches current weather once per day and commits the result to the default branch.  
-This creates a growing dataset and consistent Git activity while remaining practical and resume-friendly.
 
 **Data source:** Open-Meteo (free public API)  
 **Hosted on:** GitHub
